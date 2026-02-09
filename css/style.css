@@ -1824,3 +1824,323 @@ video {
   color: rgb(59, 59, 59);
   align-items: center;
 }
+
+.image-container {
+  position: relative;
+  /* display: flex; */
+  /* margin-right: -500px; */
+}
+
+.chucks-image1 {
+  width: 380px;
+  height: 120vh;
+  margin-top: 500px;
+  margin-left: -600px;
+}
+
+.about-us {
+  justify-content: center;
+  align-items: center;
+  color: green;
+  z-index: 2;
+  margin-top: 500px;
+  margin-left: -120px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+
+.Estate-Company {
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  margin-top: 540px;
+  margin-left: -130px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  font-size: 55px;
+  color: rgb(48, 47, 47);
+}
+
+.Far-far {
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  margin-top: -650px;
+  margin-left: -150px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  color: rgb(121, 120, 120);
+}
+
+.container123456 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.class50 {
+  margin-left: -1000px;
+  display: flex;
+  margin-top: 30px;
+  justify-content: center;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.class210 {
+  margin-left: -500px;
+  display: flex;
+  margin-top: -60px;
+  justify-content: center;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.class450 {
+  margin-left: -100px;
+  display: flex;
+  margin-top: -60px;
+  justify-content: center;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.class100 {
+  margin-left: 300px;
+  display: flex;
+  margin-top: -60px;
+  justify-content: center;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.years {
+  justify-content: center;
+  color: green;
+  align-items: center;
+  margin-top: 10px;
+  margin-left: -130px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.total11 {
+  justify-content: center;
+  color: green;
+  align-items: center;
+  margin-top: -20px;
+  margin-left: 80px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.qualified {
+  justify-content: center;
+  color: green;
+  align-items: center;
+  margin-top: -20px;
+  margin-left: 300px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.branches11 {
+  justify-content: center;
+  color: green;
+  align-items: center;
+  margin-top: -20px;
+  margin-left: 500px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.image777 {
+  width: 700px;
+  height: 60vh;
+  margin-top: 50px;
+  margin-left: -100px;
+}
+
+.image-container777 {
+  position: relative;
+  margin-top: 150px;
+}
+
+.image-container777::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 128, 0, 0.8);
+}
+
+.image-container777 img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.life1 {
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: -250px;
+  z-index: 4;
+  margin-left: 400px;
+}
+
+.life2 {
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  color: #ebe8e8;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: -110px;
+  margin-left: 400px;
+}
+
+.GET1 {
+  border-radius: 0%;
+  width: 150px;
+  background-color: rgb(8, 8, 8);
+  position: absolute;
+  margin-left: 1000px;
+  margin-top: -180px;
+  z-index: 2;
+  border: 1px solid black;
+}
+
+.GET1 {
+  color: #ebe8e8;
+  align-items: center;
+  text-align: center;
+  font-weight: bold;
+}
+
+.background-color3 {
+  background: linear-gradient(rgb(238, 236, 236));
+  margin: 0;
+  height: 80vh;
+  /* background-repeat: no-repeat; */
+  background-attachment: fixed;
+  margin-top: -530px;
+  z-index: 1;
+}
+
+.Testimonial {
+  color: green;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  margin-top: 100px;
+  margin-left: 660px;
+}
+
+.Clients {
+  color: rgb(56, 56, 56);
+  align-items: center;
+  text-align: center;
+  display: flex;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  font-size: 60px;
+  margin-top: 20px;
+  margin-left: 520px;
+  font-weight: bold;
+}
+
+.box-container {
+  align-items: center;
+  text-align: center;
+  line-height: 1.8;
+  display: flex;
+}
+
+.chucks-box4 {
+  width: 400px;
+  height: 50vh;
+  background-color: #f1f0f0;
+  margin-top: -800px;
+  margin: auto;
+  margin-left: 120px;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  display: flex;
+}
+
+.box-container,
+.background-color2 {
+  background-color: #e7e6e6;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 150vh;
+  margin-top: -220px;
+  padding: auto;
+}
+
+.chucks-box5 {
+  width: 400px;
+  height: 50vh;
+  background-color: #f1f0f0;
+  margin-top: -200px;
+  margin: auto;
+  margin-left: 30px;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  display: flex;
+}
+
+.chucks-box6 {
+  width: 400px;
+  height: 50vh;
+  background-color: #f1f0f0;
+  margin-top: -800px;
+  margin: auto;
+  margin-right: 90px;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  display: flex;
+}
+
+.far-far1{
+  display: inline;
+  align-items: center;
+  line-height: 1.9;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(37, 37, 37);
+  text-align: left;
+  margin-top: -120px;
+  margin-left: -430px;
+  z-index: 2;
+  font-weight: bold;
+}
+
+.far-far2{
+  display: inline;
+  align-items: center;
+  line-height: 1.9;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(37, 37, 37);
+  text-align: left;
+  margin-top: -120px;
+  margin-left: -390px;
+  z-index: 2;
+  font-weight: bold;
+}
+
+
