@@ -23,6 +23,7 @@ body {
   background-color: rgb(39, 39, 39);
   align-items: center;
   cursor: pointer;
+  list-style: none;
 }
 
 ul {
@@ -35,13 +36,22 @@ ul {
   cursor: pointer;
 }
 
+.chucks {
+  color: #e7e6e6;
+  font-size: 20px;
+  text-align: left;
+  margin-left: -890px;
+  margin-top: -30px;
+}
+
 .real {
   color: white;
   display: flex;
-  font-size: large;
+  font-size: 15px;
   margin: 20px;
   align-items: center;
   cursor: pointer;
+  margin-top: 30px;
 }
 
 ul {
@@ -171,7 +181,7 @@ margin: auto; */
   display: flex;
   text-align: center;
   display: inline-block;
-  border: 1px solid rgb(179, 177, 177);
+  border: 1px solid rgb(77, 76, 76);
   position: relative;
 }
 .container .box:nth-child(2) {
@@ -185,7 +195,7 @@ margin: auto; */
   display: flex;
   text-align: center;
   display: inline-block;
-  border: 1px solid rgb(8, 212, 8);
+  border: 1px solid rgb(4, 100, 4);
   color: #fff;
   /* vertical-align: top; */
   position: relative;
@@ -202,7 +212,7 @@ margin: auto; */
   height: 80px;
   width: -20%;
   display: flex;
-  border: 1px solid white;
+  border: 1px solid rgb(77, 76, 76);
 }
 .container .box:nth-child(4) {
   background-color: white;
@@ -214,7 +224,7 @@ margin: auto; */
   height: 80px;
   width: -20%;
   display: flex;
-  border: 1px solid white;
+  border: 1px solid rgb(77, 76, 76);
 }
 .container .box:nth-child(5) {
   background-color: white;
@@ -226,7 +236,7 @@ margin: auto; */
   height: 80px;
   width: -20%;
   display: flex;
-  border: 1px solid white;
+  border: 1px solid rgb(77, 76, 76);
 }
 .container .box:nth-child(6) {
   background-color: white;
@@ -238,7 +248,7 @@ margin: auto; */
   height: 80px;
   width: -20%;
   display: flex;
-  border: 1px solid white;
+  border: 1px solid rgb(77, 76, 76);
 }
 .container .box:nth-child(7) {
   background-color: rgb(8, 212, 8);
@@ -250,7 +260,7 @@ margin: auto; */
   height: 80px;
   width: -20%;
   display: flex;
-  border: 1px solid rgb(8, 212, 8);
+  border: 1px solid rgb(4, 100, 4);
 }
 .container.div {
   margin: -10px;
@@ -306,7 +316,7 @@ margin: auto; */
   margin: auto;
   color: rgb(14, 13, 13);
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 60px;
+  font-size: 40px;
   justify-items: center;
   text-align: center;
   padding: -100px;
@@ -496,21 +506,25 @@ margin: auto; */
 .box1:hover {
   background-color: rgb(3, 102, 3);
   transition: 0.3s;
+  color: #fff;
 }
 
 .box2:hover {
   background-color: rgb(3, 102, 3);
   transition: 0.3s;
+  color: #fff;
 }
 
 .box3:hover {
   background-color: rgb(3, 102, 3);
   transition: 0.3s;
+  color: #fff;
 }
 
 .box4:hover {
   background-color: rgb(3, 102, 3);
   transition: 0.3s;
+  color: #fff;
 }
 
 .properties2 {
@@ -1238,7 +1252,7 @@ margin: auto; */
   justify-content: center;
   display: flex;
   text-align: center;
-  font-size: 60px;
+  font-size: 40px;
   font-family: Arial, Helvetica, sans-serif;
   color: rgb(17, 17, 17);
   font-weight: bold;
@@ -1248,11 +1262,11 @@ margin: auto; */
 .image {
   width: -50px;
   justify-content: center;
-  padding: 100px;
+  padding: 10px;
   align-items: center;
   border-radius: 1px solid;
   margin-left: 30px;
-  margin-top: -2px;
+  margin-top: 120px;
 }
 
 .small-image {
@@ -1843,21 +1857,22 @@ video {
   align-items: center;
   color: green;
   z-index: 2;
-  margin-top: 500px;
-  margin-left: -120px;
+  margin-top: 250px;
+  margin-left: -80px;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: bold;
+  font-size: 30px;
 }
 
 .Estate-Company {
   justify-content: center;
   align-items: center;
   z-index: 2;
-  margin-top: 540px;
-  margin-left: -130px;
+  margin-top: 40px;
+  margin-left: -90px;
   font-family: Arial, Helvetica, sans-serif;
   font-weight: bold;
-  font-size: 55px;
+  font-size: 40px;
   color: rgb(48, 47, 47);
 }
 
@@ -1865,7 +1880,7 @@ video {
   justify-content: center;
   align-items: center;
   z-index: 2;
-  margin-top: -650px;
+  margin-top: -680px;
   margin-left: -150px;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 20px;
@@ -2025,13 +2040,13 @@ video {
 }
 
 .background-color3 {
-  background: linear-gradient(rgb(238, 236, 236));
+  background: linear-gradient(rgb(197, 196, 196));
   margin: 0;
-  height: 80vh;
+  height: vh;
   /* background-repeat: no-repeat; */
   background-attachment: fixed;
   margin-top: -530px;
-  z-index: 1;
+  z-index: 2;
 }
 
 .Testimonial {
@@ -2089,58 +2104,347 @@ video {
   padding: auto;
 }
 
-.chucks-box5 {
-  width: 400px;
-  height: 50vh;
-  background-color: #f1f0f0;
-  margin-top: -200px;
-  margin: auto;
-  margin-left: 30px;
-  justify-content: center;
-  align-items: center;
-  position: relative;
+.container333 {
   display: flex;
+  justify-content: center;
+  gap: 10px;
 }
 
-.chucks-box6 {
-  width: 400px;
-  height: 50vh;
-  background-color: #f1f0f0;
-  margin-top: -800px;
-  margin: auto;
-  margin-right: 90px;
-  justify-content: center;
-  align-items: center;
-  position: relative;
-  display: flex;
+.band {
+  width: 30%;
+  height: 40vh;
+  background-color: #e7e6e6;
+  margin-top: 100px;
 }
 
-.far-far1{
-  display: inline;
-  align-items: center;
-  line-height: 1.9;
-  font-size: 16px;
+.far1 {
+  align-items: left;
   font-family: Arial, Helvetica, sans-serif;
-  color: rgb(37, 37, 37);
-  text-align: left;
-  margin-top: -120px;
-  margin-left: -430px;
-  z-index: 2;
+  line-height: 1.9;
+  justify-content: center;
+  margin-top: -250px;
+  font-size: 16px;
+  margin-left: 100px;
+  color: rgb(26, 25, 25);
   font-weight: bold;
 }
 
-.far-far2{
-  display: inline;
-  align-items: center;
-  line-height: 1.9;
-  font-size: 16px;
+.far2 {
+  align-items: left;
   font-family: Arial, Helvetica, sans-serif;
-  color: rgb(37, 37, 37);
-  text-align: left;
+  line-height: 1.9;
+  justify-content: center;
   margin-top: -120px;
-  margin-left: -390px;
-  z-index: 2;
+  font-size: 16px;
+  margin-left: 550px;
+  color: rgb(26, 25, 25);
   font-weight: bold;
 }
 
+.far3 {
+  align-items: left;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.9;
+  justify-content: center;
+  margin-top: -120px;
+  font-size: 16px;
+  margin-left: 1010px;
+  color: rgb(26, 25, 25);
+  font-weight: bold;
+}
 
+.yeet1 {
+  border-radius: 150px;
+  width: 5%;
+  height: 10vh;
+  margin-left: 100px;
+  margin-top: -80px;
+  margin-bottom: -80px;
+}
+
+.yeet2 {
+  border-radius: 150px;
+  width: 5%;
+  height: 10vh;
+  margin-left: 570px;
+  margin-top: -80px;
+  margin-bottom: -70px;
+}
+
+.yeet3 {
+  border-radius: 150px;
+  width: 5%;
+  height: 10vh;
+  margin-left: 1020px;
+  margin-top: -80px;
+  margin-bottom: -60px;
+}
+
+.Roger1 {
+  justify-content: center;
+  align-items: left;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 200px;
+  margin-top: -20px;
+}
+
+.Roger2 {
+  justify-content: center;
+  align-items: left;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 680px;
+  margin-top: -20px;
+}
+
+.Roger3 {
+  justify-content: center;
+  align-items: left;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 1120px;
+  margin-top: -20px;
+}
+
+.Marketing1 {
+  justify-content: center;
+  align-items: left;
+  font-family: Arial, Helvetica, sans-serif;
+  color: green;
+  margin-left: 200px;
+  margin-top: -10px;
+}
+
+.Marketing2 {
+  justify-content: center;
+  align-items: left;
+  font-family: Arial, Helvetica, sans-serif;
+  color: green;
+  margin-left: 680px;
+  margin-top: -10px;
+}
+
+.Marketing3 {
+  justify-content: center;
+  align-items: left;
+  font-family: Arial, Helvetica, sans-serif;
+  color: green;
+  margin-left: 1120px;
+  margin-top: -10px;
+}
+
+.victor1 {
+  margin-top: 150px;
+  width: 250px;
+  height: 40vh;
+}
+
+.victor2 {
+  margin-top: -450px;
+  width: 250px;
+  height: 40vh;
+  margin-left: 250px;
+  margin-bottom: 20px;
+}
+
+.victor3 {
+  margin-top: -450px;
+  width: 250px;
+  height: 40vh;
+  margin-left: 501px;
+  margin-bottom: 39px;
+}
+
+.victor4 {
+  margin-top: -450px;
+  width: 250px;
+  height: 40vh;
+  margin-left: 752px;
+  margin-bottom: 57px;
+}
+
+.victor5 {
+  margin-top: -450px;
+  width: 250px;
+  height: 40vh;
+  margin-left: 1002px;
+  margin-bottom: 75px;
+}
+
+.victor6 {
+  margin-top: -450px;
+  width: 250px;
+  height: 40vh;
+  margin-left: 1253px;
+  margin-bottom: 95px;
+}
+
+.real-Estate-Company2 {
+  /* background-color: rgb(2, 2, 78); */
+  background-color: #06112A;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 90vh;
+  padding: 20px;
+  margin-top: -100px;
+}
+
+.logo {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: -550px;
+  font-weight: bold;
+  font-size: 20px;
+  margin-left: 150px;
+}
+
+.logo2 {
+  color: white;
+  display: flex;
+  font-size: 15px;
+  margin-left: 150px;
+  align-items: center;
+  cursor: pointer;
+  margin-top: -5px;
+}
+
+.footer {
+  display: flex;
+}
+
+.offer {
+  color: #e7e6e6;
+  margin-top: -210px;
+  margin-left: 500px;
+  font-size: 24px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.river2 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  margin-top: 70px;
+  margin-left: 150px;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+.Location2 {
+  display: flex;
+  justify-content: center;
+  color: white;
+  flex-direction: column;
+  margin-left: 500px;
+  line-height: 2.3;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  margin-top: -820px;
+}
+
+.Company {
+  color: #e7e6e6;
+  margin-top: -565px;
+  margin-left: 100px;
+  font-size: 24px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Home4 {
+  color: white;
+  flex-direction: column;
+  line-height: 2.3;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  margin-top: -860px;
+  text-align: left;
+}
+
+.Quick {
+  color: #e7e6e6;
+  margin-top: -565px;
+  margin-left: 100px;
+  font-size: 24px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.quick4 {
+  color: white;
+  flex-direction: column;
+  line-height: 2.3;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  margin-top: -860px;
+  text-align: left;
+}
+
+.Have {
+  color: #e7e6e6;
+  margin-top: -565px;
+  margin-left: 100px;
+  font-size: 24px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.have3 {
+  color: white;
+  flex-direction: column;
+  line-height: 1.2;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  margin-top: -920px;
+  margin-left: 100px;
+}
+
+.dell1{
+  color: white;
+  margin-top: -410px;
+  margin-left: -220px;
+}
+
+.dell2{
+  color: white;
+  margin-top: -370px;
+  margin-left: -100px;
+}
+
+.fa-phone{
+  color: green;
+}
+
+.fa-paper-plane{
+  color: green;
+  margin-left: -25px;
+}
+
+.fa-dove{
+  color: green;
+  margin-top: -500px;
+  margin-left: -500px;
+}
+
+.copy-right{
+  margin-top: -100px;
+  margin-left: -800px;
+  color: white;
+}
+
+.Location2:hover{
+  color: green;
+}
+
+.Home4:hover{
+  color: green;
+}
+
+.quick4:hover{
+  color: green;
+}
+
+.have3:hover{
+  color: green;
+}
